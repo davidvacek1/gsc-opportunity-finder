@@ -2,6 +2,8 @@
 
 Fast first-pass opportunity reports from Google Search Console CSV exports.
 
+Created by [SEO Pohotovost](https://seopohotovost.cz), a Czech SEO consultancy focused on practical search visibility work.
+
 The tool is built for SEO consultants and content teams who already export GSC data and want a practical shortlist of what to fix first:
 
 - quick wins on positions 4-15 with CTR below post-AIO benchmarks,

@@ -29,6 +29,10 @@ classifiers = [
 [project.scripts]
 gsc-opportunity-finder = "gsc_opportunity_finder.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/davidvacek1/gsc-opportunity-finder"
+"SEO Pohotovost" = "https://seopohotovost.cz"
+
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 
