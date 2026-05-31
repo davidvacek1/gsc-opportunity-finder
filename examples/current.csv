@@ -1,0 +1,11 @@
+query,page,clicks,impressions,ctr,position
+best running shoes,https://example.com/blog/best-running-shoes,35,1400,2.5%,6.4
+running shoes sale,https://example.com/category/running-shoes,20,900,2.2%,4.8
+running shoes sale,https://example.com/blog/running-shoes-guide,14,700,2.0%,7.2
+how to clean running shoes,https://example.com/blog/clean-running-shoes,90,1500,6.0%,8.1
+trail shoes review,https://example.com/blog/trail-shoes-review,5,650,0.8%,2.4
+example brand shoes,https://example.com/,400,1000,40%,1.1
+marathon shoes,https://example.com/blog/marathon-shoes,4,600,0.7%,12.0
+shoe size chart,https://example.com/guide/shoe-size-chart,50,600,8.3%,9.0
+shoe size chart,https://example.com/blog/shoe-size-chart,30,500,6.0%,10.0
+running shoe laces,https://example.com/product/running-laces,5,120,4.1%,5.4
